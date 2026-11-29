@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "items": [
   {
    "id": "aibe22-wish",
@@ -63,6 +63,39 @@
    ],
    "go": {
     "view": "sprint"
+   },
+   "url": "https://www.allindiabarexamination.com"
+  },
+  {
+   "id": "aibe22-key",
+   "seg": "aibe",
+   "from": "2026-11-30",
+   "until": "2027-01-31",
+   "date": "2026-11-30",
+   "pop": true,
+   "art": "📝",
+   "kick": [
+    "AIBE 22 · answer key and result",
+    "AIBE 22 · उत्तर कुंजी और परिणाम"
+   ],
+   "title": [
+    "Exam done! Watch for the answer key",
+    "परीक्षा हो गई! अब उत्तर कुंजी की प्रतीक्षा"
+   ],
+   "sub": [
+    "Provisional key, objection window, then the final key and result.",
+    "अनंतिम कुंजी, आपत्ति अवधि, फिर अंतिम कुंजी और परिणाम।"
+   ],
+   "text": [
+    "Well done on finishing AIBE 22. The Bar Council of India first puts out a provisional answer key set-wise, with a short paid window to object. The final key and the result follow later. No date has been announced yet; we will update this card when the official site does.\n\nKeep your question booklet set code handy so you can check your score as soon as the key is out.",
+    "AIBE 22 पूरी करने पर बधाई। बार काउंसिल ऑफ इंडिया पहले सेट-वार अनंतिम उत्तर कुंजी जारी करती है, जिस पर शुल्क देकर थोड़े समय में आपत्ति की जा सकती है। अंतिम कुंजी और परिणाम बाद में आते हैं। अभी कोई तिथि घोषित नहीं हुई है; आधिकारिक साइट पर घोषणा होते ही हम यह कार्ड अपडेट करेंगे।\n\nअपनी प्रश्न-पुस्तिका का सेट कोड संभालकर रखें, ताकि कुंजी आते ही अपना स्कोर जाँच सकें।"
+   ],
+   "btn": [
+    "Browse legal jobs",
+    "विधि नौकरियाँ देखें"
+   ],
+   "go": {
+    "view": "jobs"
    },
    "url": "https://www.allindiabarexamination.com"
   },
