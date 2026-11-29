@@ -2,100 +2,35 @@
  "updated": "2026-11-29",
  "items": [
   {
-   "id": "aibe22-wish",
-   "seg": "aibe",
-   "from": "2026-11-28",
-   "until": "2026-11-29",
-   "date": "2026-11-29",
-   "pop": true,
-   "art": "🌟",
-   "kick": [
-    "AIBE 22 · Sunday 29 November",
-    "AIBE 22 · रविवार 29 नवम्बर"
-   ],
-   "title": [
-    "All the very best for AIBE 22!",
-    "AIBE 22 के लिए हार्दिक शुभकामनाएँ!"
-   ],
-   "sub": [
-    "From all of us at Dhaara and StudyIQ Judiciary.",
-    "Dhaara और StudyIQ Judiciary की पूरी टीम की ओर से।"
-   ],
-   "text": [
-    "You have practised the PYQs and the mocks. Now trust your preparation.\n\nBefore you leave: admit card, a photo ID, and only the material your admit card permits. Reach the centre early.\n\nIn the hall: attempt all 100 questions, as there is no negative marking. Read each question twice, and keep the bare Act for questions you are unsure of.\n\nGo well, future advocate. We are cheering for you!",
-    "आपने PYQ और मॉक का अभ्यास कर लिया है। अब अपनी तैयारी पर भरोसा रखें।\n\nघर से निकलने से पहले: प्रवेश-पत्र, फ़ोटो पहचान-पत्र, और केवल वही सामग्री जिसकी अनुमति प्रवेश-पत्र में है। केंद्र पर समय से पहले पहुँचें।\n\nपरीक्षा कक्ष में: सभी 100 प्रश्न हल करें, क्योंकि ऋणात्मक अंकन नहीं है। हर प्रश्न दो बार पढ़ें, और जिन प्रश्नों पर संदेह हो उनके लिए बेयर एक्ट देखें।\n\nभावी अधिवक्ता, शुभकामनाएँ। हम आपके साथ हैं!"
-   ],
-   "btn": [
-    "Quick revision",
-    "त्वरित पुनरावृत्ति"
-   ],
-   "go": {
-    "view": "sprint"
-   },
-   "url": "https://www.allindiabarexamination.com"
-  },
-  {
-   "id": "aibe22",
-   "seg": "aibe",
-   "until": "2026-11-29",
-   "date": "2026-11-29",
-   "pop": true,
-   "art": "🎯",
-   "kick": [
-    "AIBE 22 · Sunday 29 November",
-    "AIBE 22 · रविवार 29 नवम्बर"
-   ],
-   "title": [
-    "Final week: one mock a day until the exam",
-    "अन्तिम सप्ताह: परीक्षा तक रोज़ एक मॉक"
-   ],
-   "sub": [
-    "Daily mock, score card and your weak subjects first.",
-    "रोज़ मॉक, स्कोर कार्ड और पहले आपके कमज़ोर विषय।"
-   ],
-   "text": [
-    "AIBE 22 is on Sunday, 29 November 2026. Keep your admit card and the permitted bare Acts ready.\n\nIn the app this week: a daily mock, your score against the pass mark, and revision of the subjects where you lose marks.",
-    "AIBE 22 रविवार, 29 नवम्बर 2026 को है। प्रवेश-पत्र और अनुमत बेयर एक्ट तैयार रखें।\n\nइस सप्ताह ऐप में: रोज़ एक मॉक, उत्तीर्णांक के मुक़ाबले आपका स्कोर, और जिन विषयों में अंक कटते हैं उनकी पुनरावृत्ति।"
-   ],
-   "btn": [
-    "Open my sprint",
-    "मेरा स्प्रिंट खोलें"
-   ],
-   "go": {
-    "view": "sprint"
-   },
-   "url": "https://www.allindiabarexamination.com"
-  },
-  {
    "id": "aibe22-key",
    "seg": "aibe",
-   "from": "2026-11-30",
+   "from": "2026-11-29",
    "until": "2027-01-31",
-   "date": "2026-11-30",
+   "date": "2026-11-29",
    "pop": true,
-   "art": "📝",
+   "art": "🗝️",
    "kick": [
-    "AIBE 22 · answer key and result",
-    "AIBE 22 · उत्तर कुंजी और परिणाम"
+    "AIBE 22 · answer key",
+    "AIBE 22 · उत्तर कुंजी"
    ],
    "title": [
-    "Exam done! Watch for the answer key",
-    "परीक्षा हो गई! अब उत्तर कुंजी की प्रतीक्षा"
+    "AIBE 22 paper and answer key are in the app",
+    "AIBE 22 पेपर और उत्तर कुंजी ऐप में"
    ],
    "sub": [
-    "Provisional key, objection window, then the final key and result.",
-    "अनंतिम कुंजी, आपत्ति अवधि, फिर अंतिम कुंजी और परिणाम।"
+    "Set C with Dhaara's unofficial key and solutions.",
+    "सेट C, Dhaara की अनौपचारिक कुंजी और हल सहित।"
    ],
    "text": [
-    "Well done on finishing AIBE 22. The Bar Council of India first puts out a provisional answer key set-wise, with a short paid window to object. The final key and the result follow later. No date has been announced yet; we will update this card when the official site does.\n\nKeep your question booklet set code handy so you can check your score as soon as the key is out.",
-    "AIBE 22 पूरी करने पर बधाई। बार काउंसिल ऑफ इंडिया पहले सेट-वार अनंतिम उत्तर कुंजी जारी करती है, जिस पर शुल्क देकर थोड़े समय में आपत्ति की जा सकती है। अंतिम कुंजी और परिणाम बाद में आते हैं। अभी कोई तिथि घोषित नहीं हुई है; आधिकारिक साइट पर घोषणा होते ही हम यह कार्ड अपडेट करेंगे।\n\nअपनी प्रश्न-पुस्तिका का सेट कोड संभालकर रखें, ताकि कुंजी आते ही अपना स्कोर जाँच सकें।"
+    "Attempt the real Set C paper in exam conditions, or open the answer key with the provision or judgment behind each answer. This is Dhaara's unofficial key. The Bar Council of India will publish the official provisional key set-wise on allindiabarexamination.com, with a short paid objection window, then the final key and the result. Where the BCI key differs, it prevails.",
+    "असली सेट C पेपर परीक्षा जैसी स्थिति में दें, या हर उत्तर के पीछे के प्रावधान या निर्णय सहित उत्तर कुंजी देखें। यह Dhaara की अनौपचारिक कुंजी है। बार काउंसिल ऑफ इंडिया आधिकारिक अनंतिम कुंजी सेट-वार allindiabarexamination.com पर जारी करेगी, थोड़े समय की शुल्क-सहित आपत्ति अवधि के साथ, फिर अंतिम कुंजी और परिणाम। जहाँ BCI कुंजी अलग हो, वही मान्य होगी।"
    ],
    "btn": [
-    "Browse legal jobs",
-    "विधि नौकरियाँ देखें"
+    "Open the answer key",
+    "उत्तर कुंजी खोलें"
    ],
    "go": {
-    "view": "jobs"
+    "view": "fpkey"
    },
    "url": "https://www.allindiabarexamination.com"
   },
