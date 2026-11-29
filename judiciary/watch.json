@@ -2,28 +2,28 @@
  "updated": "2026-11-29",
  "items": [
   {
-   "id": "aibe22-key",
-   "seg": "aibe",
+   "id": "aibe22-keys",
+   "seg": "all",
    "from": "2026-11-29",
    "until": "2027-01-31",
    "date": "2026-11-29",
-   "pop": true,
+   "pop": false,
    "art": "🗝️",
    "kick": [
     "AIBE 22 · answer key",
     "AIBE 22 · उत्तर कुंजी"
    ],
    "title": [
-    "AIBE 22 paper and answer key are in the app",
-    "AIBE 22 पेपर और उत्तर कुंजी ऐप में"
+    "AIBE 22 answer key: all four sets",
+    "AIBE 22 उत्तर कुंजी: चारों सेट"
    ],
    "sub": [
-    "Set C with Dhaara's unofficial key and solutions.",
-    "सेट C, Dhaara की अनौपचारिक कुंजी और हल सहित।"
+    "Sets A, B, C and D, with full solutions for Set C.",
+    "सेट A, B, C और D, सेट C के पूरे हल सहित।"
    ],
    "text": [
-    "Attempt the real Set C paper in exam conditions, or open the answer key with the provision or judgment behind each answer. This is Dhaara's unofficial key. The Bar Council of India will publish the official provisional key set-wise on allindiabarexamination.com, with a short paid objection window, then the final key and the result. Where the BCI key differs, it prevails.",
-    "असली सेट C पेपर परीक्षा जैसी स्थिति में दें, या हर उत्तर के पीछे के प्रावधान या निर्णय सहित उत्तर कुंजी देखें। यह Dhaara की अनौपचारिक कुंजी है। बार काउंसिल ऑफ इंडिया आधिकारिक अनंतिम कुंजी सेट-वार allindiabarexamination.com पर जारी करेगी, थोड़े समय की शुल्क-सहित आपत्ति अवधि के साथ, फिर अंतिम कुंजी और परिणाम। जहाँ BCI कुंजी अलग हो, वही मान्य होगी।"
+    "Check your answers for Sets A, B, C and D. This is an unofficial key. The Bar Council of India will publish its provisional key, the objection window and the result on allindiabarexamination.com, and the BCI key prevails.",
+    "सेट A, B, C और D के उत्तर जाँचें। यह अनौपचारिक कुंजी है। बार काउंसिल ऑफ इंडिया अपनी अनंतिम कुंजी, आपत्ति अवधि और परिणाम allindiabarexamination.com पर जारी करेगी, और BCI कुंजी ही मान्य होगी।"
    ],
    "btn": [
     "Open the answer key",
