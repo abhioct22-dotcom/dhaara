@@ -1,0 +1,94 @@
+{
+"papers": [
+{
+"id": "dapp21",
+"f": "dapp21.json",
+"t": [
+"Delhi APP 2021 · Law",
+"दिल्ली ए.पी.पी. 2021 · विधि"
+],
+"year": 2021,
+"held": "2021",
+"paper": "Combined Recruitment Test · Law",
+"n": 119,
+"mins": 120,
+"subj": {
+"Constitution": 31,
+"Indian Penal Code": 21,
+"Criminal Procedure": 14,
+"Evidence": 15,
+"Anti-Corruption Laws": 22,
+"Information Technology Act": 8,
+"Money Laundering (PMLA)": 8
+}
+},
+{
+"id": "dapp20",
+"f": "dapp20.json",
+"t": [
+"Delhi APP 2020 · Law",
+"दिल्ली ए.पी.पी. 2020 · विधि"
+],
+"year": 2020,
+"held": "8 Mar 2020",
+"paper": "CBRT · Law",
+"n": 120,
+"mins": 120,
+"subj": {
+"Constitution": 15,
+"Indian Penal Code": 10,
+"Criminal Procedure": 10,
+"Evidence": 10,
+"Information Technology Act": 10,
+"Commercial & Economic Laws": 20,
+"Contract": 5,
+"Civil Procedure": 10,
+"Transfer of Property": 10,
+"International Law": 10,
+"Intellectual Property": 10
+}
+},
+{
+"id": "dapp17",
+"f": "dapp17.json",
+"t": [
+"Delhi APP 2017 · Law",
+"दिल्ली ए.पी.पी. 2017 · विधि"
+],
+"year": 2017,
+"held": "25 Nov 2017",
+"paper": "Recruitment Test · Law",
+"n": 120,
+"mins": 120,
+"subj": {
+"Constitution": 25,
+"Criminal Procedure": 16,
+"Indian Penal Code": 21,
+"Evidence": 14,
+"Anti-Corruption Laws": 29,
+"Information Technology Act": 15
+}
+},
+{
+"id": "dapp15",
+"f": "dapp15.json",
+"t": [
+"Delhi APP 2015 · Law",
+"दिल्ली ए.पी.पी. 2015 · विधि"
+],
+"year": 2015,
+"held": "2015",
+"paper": "Recruitment Test · Law",
+"n": 109,
+"mins": 120,
+"subj": {
+"Anti-Corruption Laws": 10,
+"Indian Penal Code": 25,
+"Criminal Procedure": 24,
+"Evidence": 25,
+"Constitution": 25
+},
+"note": "Questions 1–10 are missing from the source scan."
+}
+]
+}
